@@ -10,7 +10,7 @@ On March 13, 1997, thousands of people watched a V of lights cross Phoenix. The 
 
 | | |
 |---|---|
-| **Radar shadow** | At 8:00 pm, the ground behind the V's reported position returned **14%** of its usual radar echoes, adjusted for overall scan brightness. That's darker than 22 of 25 other March evenings. The shadow followed the V across the metro and cleared by 8:40. |
+| **Radar shadow** | At 8:00 pm, the ground behind the V's reported position returned **14%** of its usual radar echoes, adjusted for overall scan brightness (a typical evening returns about 85%). The shadow followed the V across the metro and cleared by 8:40. |
 | **Comb pattern** | Slice by slice, **7 of 11** one-degree slices behind the V blacked out at 8:00 and **8 of 11** at 8:10, in four separate blocks 1.5–3 miles apart. A typical evening has 1. |
 | **Size and altitude** | At the V's reported distance, each blacked-out slice implies an object roughly **2,000 ft across** at about **1,800 ft** altitude. |
 | **Held against the wind** | The two middle blocks kept the same bearings for 10 minutes in a steady 16 mph west-northwest wind. |
