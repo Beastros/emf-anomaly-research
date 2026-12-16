@@ -53,6 +53,15 @@ svg,canvas{display:block;width:100%}
 </div>
 </div></header>
 
+<section style="padding:clamp(36px,6vw,64px) 0"><div class="w narrow">
+<div class="num">Abstract</div>
+<p>This study compares the Phoenix weather radar's recordings from the night of March 13, 1997 with every other evening that March: about 520 scans of the radar's lowest beam. Witness positions come from the 30 public sighting reports filed from Arizona that night, placed on the map and the clock before the radar was examined.</p>
+<p>Hills, towers and buildings return the same radar echoes every night, which makes them a reference. Where those echoes went missing behind the reported V, something solid was blocking the beam. The same night was also checked against Doppler wind and turbulence data, weather balloons, airport weather logs, EPA air-quality monitors, seismometers, magnetometers, GPS stations, GOES-8 satellite imagery and three home videos, each compared with the same minutes on other March evenings.</p>
+<p class="src">Code, scripts and result files: <a href="https://github.com/Beastros/emf-anomaly-research/tree/main/radar_shadow" style="color:#ff3df2">radar_shadow/ on GitHub</a> · Plain-language version: <a href="index.html" style="color:#ff3df2">The Phoenix Lights: clues in the radar signature</a></p>
+<p class="src">All data is free and public: NEXRAD via the Unidata archive on AWS · NUFORC · NOAA (IGRA, CORS, GridSat-GOES, airport METARs) · EPA AirData · EarthScope · INTERMAGNET · terrain from AWS elevation tiles · map freeways from OpenStreetMap (today's network) · home video by Terry Proctor and Tom King, plus archived 10 pm footage. All times are Arizona time (MST). Analysis was run in code against the raw data, with Claude, an AI assistant.</p>
+</div></section>
+
+
 <section><div class="w split">
 <div><div class="num">The method</div><h2>How a radar sees a shadow</h2>
 <p>The radar's lowest beam skims the ground. Hills, towers and buildings bounce it back in nearly the same pattern every night, so each scan is a fingerprint of the ground.</p>
@@ -159,7 +168,7 @@ svg,canvas{display:block;width:100%}
 
 
 <section class="methods"><div class="w narrow">
-<div class="num">Methods</div><h2>How the analysis was done</h2>
+<div class="num">Methods</div><h2>Method details</h2>
 <ol>
 <li><b>Radar data:</b> NEXRAD Level II from the Phoenix radar (KIWA), lowest tilt (0.5°), every March 1997 evening from 7:15 to 10:45 pm, about 520 scans.</li>
 <li><b>Ground fingerprint:</b> cells returning at least 5 dBZ on 30% or more of all scans count as reliable ground echoes. A cell's expected return is how often it was lit on other evenings within six minutes of the same time.</li>
@@ -171,8 +180,7 @@ svg,canvas{display:block;width:100%}
 <li><b>Range echoes:</b> cells of at least 15 dBZ that aren't regular ground echoes, in a box centered 154 km southwest of the radar, counted per scan for every evening.</li>
 <li><b>Other sensors:</b> Doppler velocity and spectrum width, EPA hourly air-quality data, USGS and EarthScope seismometers, INTERMAGNET magnetometers, NOAA GPS stations and GOES-8 imagery, each compared against the other March evenings.</li>
 </ol>
-<p class="src">Code, scripts and result files: <a href="https://github.com/Beastros/emf-anomaly-research/tree/main/radar_shadow" style="color:#ff3df2">radar_shadow/ on GitHub</a> · Plain-language version: <a href="index.html" style="color:#ff3df2">The Phoenix Lights: clues in the radar signature</a></p>
-<p class="src">All data is free and public: NEXRAD via the Unidata archive on AWS · NUFORC · NOAA (IGRA, CORS, GridSat-GOES, airport METARs) · EPA AirData · EarthScope · INTERMAGNET · terrain from AWS elevation tiles · map freeways from OpenStreetMap (today's network) · home video by Terry Proctor and Tom King, plus archived 10 pm footage. All times are Arizona time (MST). Analysis was run in code against the raw data with Claude, an AI assistant.</p>
+
 </div></section>
 
 <script id="d" type="application/json">{"wit":[["19:25",36.04,-114.98,"Henderson NV","V-formation, 6-10 amber lights"],["19:45",34.82,-112.47,"Paulden AZ","reddish-orange cluster"],["19:47",34.6,-112.31,"Prescott Valley","5 lights, tight V-shape"],["19:58",34.17,-112.02,"Wickenburg","moving SE, total silence"],["20:03",33.85,-112.57,"Glendale","massive, blocked stars"],["20:08",33.45,-112.07,"Phoenix","Gov. Symington + Kurt Russell"],["20:14",33.28,-111.79,"Chandler","low altitude, no sound"],["20:28",32.22,-110.97,"Tucson edge","formation tracking south"]],"crowd":[["19:45","Gila Bend (I-8)",32.95,-112.45,"2 large orange-pink lights growing to 4"],["20:00","Kingman",35.19,-114.05,"5 bright orange lights in a V"],["20:00","Glendale",33.54,-112.19,""],["20:00","Phoenix",33.45,-112.07,"Black V-shape, 5 lights, silent overhead"],["20:00","East Mesa",33.41,-111.59,"Lights seen from a backyard"],["20:05","Phoenix",33.48,-112.03,"Size of 2\u20133 jumbo jets, silent and slow"],["20:12","Prescott",34.54,-112.47,"V formation of white lights"],["20:15","Prescott",34.57,-112.43,"5 lights moving NW to NE, then south"],["20:15","Scottsdale",33.49,-111.93,"Large triangle with colored lights, gliding"],["20:15","Ahwatukee",33.33,-111.98,"Line of lights becoming a 5-light triangle"],["20:20","NW Tempe",33.44,-111.95,"5 red lights in a V, north to south"],["20:25","Buckeye",33.37,-112.58,"3\u20135 lights hovering in the distance"],["20:30","Chandler",33.3,-111.84,"Craft close to a mile long passing in front"],["20:30","Chino Valley",34.76,-112.45,"5 white lights from the northwest"],["20:30","Tempe",33.42,-111.93,"5\u20137 lights that seemed to stay in place"],["20:40","Mesa CC",33.389,-111.874,"Large triangle, 5 dim amber lights"],["20:45","Phoenix",33.5,-112.1,""]]}</script>
