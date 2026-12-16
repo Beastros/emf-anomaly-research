@@ -8,3 +8,6 @@
 outputs/*
 !outputs/phoenix_lights_report.md
 !outputs/phoenix_lights_signal_share_note.md
+
+# radar_shadow raw data (rebuilt by scripts)
+radar_shadow/data/
